@@ -1,0 +1,18 @@
+/* Neon Reef Kart Cup page shell: centred 16:9 stage on a sunset backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: linear-gradient(180deg, #2b1b5e 0%, #8a2d7b 55%, #ff7e47 100%);
+  display: grid; place-items: start center; padding: 0;
+}
+#stage { width: min(1280px, 100vw); }
+#game {
+  width: 100%; height: auto; display: block; border-radius: 0 0 18px 18px;
+  box-shadow: 0 24px 70px rgba(10, 6, 30, 0.55), 0 0 0 4px rgba(255, 246, 229, 0.25);
+  background: #2b1b5e; cursor: pointer;
+}
+#hint {
+  margin: 12px 4px 0; text-align: center; color: #fff6e5;
+  font-size: 14px; font-weight: 600; text-shadow: 0 1px 6px rgba(10, 6, 30, 0.6);
+}
